@@ -11,7 +11,7 @@
 
 * [Download for Search Guard 5 and Elasticsearch 5.3.0/5.3.1/5.3.2/5.4.0](http://oss.sonatype.org/service/local/artifact/maven/content?c=jar-with-dependencies&r=releases&g=com.floragunn&a=dlic-search-guard-rest-api&v=5.3-4)
 
-* [Download for Search Guard 5 and Elasticsearch 5.3.3/5.4.1/5.4.2](http://oss.sonatype.org/service/local/artifact/maven/content?c=jar-with-dependencies&r=releases&g=com.floragunn&a=dlic-search-guard-rest-api&v=5.3-5)
+* [Download for Search Guard 5 and Elasticsearch 5.3.3/5.4.1/5.4.2/5.4.3](http://oss.sonatype.org/service/local/artifact/maven/content?c=jar-with-dependencies&r=releases&g=com.floragunn&a=dlic-search-guard-rest-api&v=5.3-5)
 
 ## Installation
 * Copy the .jar file into the ``plugins/search-guard-2/`` or ``plugins/search-guard-5/`` on all nodes
