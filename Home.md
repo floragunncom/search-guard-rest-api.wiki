@@ -31,6 +31,3 @@ All versions:
 ## Installation
 * Copy the .jar file into the ``plugins/search-guard-2/`` or ``plugins/search-guard-5/`` on all nodes
 * Restart all nodes
-
-## Detailed Documentation
-* https://github.com/floragunncom/search-guard-docs/blob/master/managementapi.md
